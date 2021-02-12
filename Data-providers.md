@@ -4,3 +4,7 @@
 It integrates knowledge of greenhouse gases foor human activities and the Earth system. It includes the three dominant greenhouse gases: carbon dioxide, methane, and nitrous oxide.
 
 The Global Carbon Project developed [The Global Carbon Atlas](http://www.globalcarbonatlas.org/en/content/welcome-carbon-atlas): A platform to explore and visualize the most up-to-date data on carbon fluxes resulting from human activities and natural processes.
+
+# Integrated Carbon Observation System (ICOS)
+
+[The Integrated Carbon Observation System](https://www.icos-cp.eu/) is a research infrastructure to quantify the greenhouse gas balance of Europe and adjacent regions.
