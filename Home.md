@@ -1,1 +1,1 @@
-Welcome to the CarbonData wiki!
+Carbon and energy issues appear in international headlines with increased frequency. Governments, non-profit organizations, and corporations conduct studies to analyze their carbon footprint on a regular basis. Their goal is to measure the impact of their activities on global warming and to establish action plans that reduce carbon emissions.
