@@ -17,3 +17,4 @@ Data supplement to the Global Carbon Budget 2020  | Global Carbon Project | | [G
 Greenhouse gas emissions interactive dashboard  | C40 cities | | [Get Data](https://www.c40knowledgehub.org/s/article/C40-cities-greenhouse-gas-emissions-interactive-dashboard?language=en_US) | |  | City level |
 Open Carbon Watch data  | Open Carbon Watch | | [Get Data](https://opencarbonwatch.org/fr) | |  | |
 Base Carbone   |ADEME |ADEME | [Get Data](https://www.data.gouv.fr/fr/datasets/5f5605e63ee74d0034395703/) | |  | |
+CO2 emissions   |International Energy Agency || [Get Data](https://www.iea.org/data-and-statistics?country=WORLD&fuel=CO2%20emissions&indicator=CO2BySource) | |  | |
